@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Streak Raccoon</title>
+
+    <!-- Rive Web Player -->
+    <script src="https://unpkg.com/@rive-app/canvas@2.13.0"></script>
+
+    <style>
+      body {
+        margin: 0;
+        background: #111;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      canvas {
+        width: 360px;
+        height: 360px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <canvas id="riveCanvas"></canvas>
+
+    <script>
+      const rive = new rive.Rive({
+        src: "strike_racoon.riv",   // IMPORTANT: your .riv file
+        canvas: document.getElementById("riveCanvas"),
+        stateMachines: "State Machine 1",  // <-- replace with your state machine name
+        autoplay: true,
+      });
+    </script>
+  </body>
+</html>
